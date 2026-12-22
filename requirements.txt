@@ -1,0 +1,12 @@
+google-generativeai
+pandas
+tqdm
+scikit-learn
+transformers
+datasets
+numpy
+scipy
+torch
+ollama
+matplotlib
+seaborn

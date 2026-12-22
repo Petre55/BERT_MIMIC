@@ -1,0 +1,52 @@
+# Local credentials and Python environments
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+.idea/
+
+# Python cache and build artifacts
+__pycache__/
+*.py[cod]
+build/
+dist/
+*.egg-info/
+
+# MIMIC-IV source data and all derived row-level datasets
+/mimic-iv-3.1/
+/note/
+*.csv
+*.csv.gz
+*.parquet
+*.feather
+*.pkl
+*.pickle
+
+# Trained model checkpoints and training output
+/final_bert_model*/
+/tmp_trainer/
+/results/
+/logs/
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+*.bin
+
+# Generated results, archived experiments, and local-only files
+/42-4_stats/
+/bow/
+/Régi/
+/Pakolós/
+evaluation_results_*.csv
+eredmenyek*.txt
+/full_support_vs_f1.png
+/SHA256SUMS.txt
+/LICENSE.txt
+/nmvvfo@deep02.inf.u-szeged.hu
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+
